@@ -47,7 +47,7 @@ If your WooCommerce version is older than 8.9 and you're using Block Checkout, t
 
 = Languages =
 
-The plugin ships with: Vietnamese (default), English, Français, Deutsch, 日本語. Since most customers run Vietnamese-language stores, the plugin displays Vietnamese for any site without a dedicated matching translation (including sites running WordPress's default English locale), rather than falling back to English. Sites explicitly configured for English/Français/Deutsch/日本語 still display in that language as expected.
+Vietnamese and English are supported out of the box. When your site language is set to Tiếng Việt, WordPress installs and updates the Vietnamese translation automatically, with nothing to configure. Translations into other languages are welcome at https://translate.wordpress.org/projects/wp-plugins/onestudio-vietnam-address-for-woocommerce/
 
 = Usage =
 

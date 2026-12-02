@@ -32,9 +32,7 @@ msgstr "https://onestudio.vn/plugins/vietnam-address-woocommerce"
 msgid ""
 "Integrates the latest Vietnamese administrative addresses into WooCommerce. "
 "Supports converting old addresses to new addresses."
-msgstr ""
-"Intègre les dernières adresses administratives vietnamiennes à WooCommerce. "
-"Prend en charge la conversion des anciennes adresses vers les nouvelles."
+msgstr "Intègre les dernières adresses administratives vietnamiennes à WooCommerce. Prend en charge la conversion des anciennes adresses vers les nouvelles."
 
 #. Author of the plugin
 #: vn-address-woocommerce.php
@@ -58,12 +56,7 @@ msgid ""
 "WooCommerce version is too old for this plugin's block checkout support. "
 "Update WooCommerce to 8.9+, or enable \"Cart and checkout shortcodes\" under "
 "%s to use the Classic Checkout instead."
-msgstr ""
-"Votre page de commande utilise le checkout par blocs de WooCommerce, mais "
-"votre version de WooCommerce est trop ancienne pour la prise en charge du "
-"checkout par blocs de cette extension. Mettez à jour WooCommerce vers la "
-"version 8.9 ou supérieure, ou activez \"Cart and checkout shortcodes\" sous "
-"%s pour utiliser le Checkout classique."
+msgstr "Votre page de commande utilise le checkout par blocs de WooCommerce, mais votre version de WooCommerce est trop ancienne pour la prise en charge du checkout par blocs de cette extension. Mettez à jour WooCommerce vers la version 8.9 ou supérieure, ou activez « Cart and checkout shortcodes » sous %s pour utiliser le Checkout classique."
 
 #: includes/class-vn-address-admin.php:86
 #: includes/class-vn-address-admin.php:193
@@ -80,9 +73,7 @@ msgstr "Vietnam Address"
 
 #: includes/class-vn-address-admin.php:160
 msgid "This will convert all orders with old address structure. Continue?"
-msgstr ""
-"Cette action va convertir toutes les commandes utilisant l'ancienne "
-"structure d'adresse. Continuer ?"
+msgstr "Cette action va convertir toutes les commandes utilisant l’ancienne structure d’adresse. Continuer ?"
 
 #: includes/class-vn-address-admin.php:161
 msgid "Converting..."
@@ -90,23 +81,23 @@ msgstr "Conversion en cours..."
 
 #: includes/class-vn-address-admin.php:162
 msgid "Conversion Results:"
-msgstr "Résultats de la conversion :"
+msgstr "Résultats de la conversion :"
 
 #: includes/class-vn-address-admin.php:163
 msgid "Converted:"
-msgstr "Converties :"
+msgstr "Converties :"
 
 #: includes/class-vn-address-admin.php:164
 msgid "Needs review:"
-msgstr "À vérifier :"
+msgstr "À vérifier :"
 
 #: includes/class-vn-address-admin.php:165
 msgid "Failed:"
-msgstr "Échouées :"
+msgstr "Échouées :"
 
 #: includes/class-vn-address-admin.php:166
 msgid "Errors:"
-msgstr "Erreurs :"
+msgstr "Erreurs :"
 
 #: includes/class-vn-address-admin.php:167
 msgid "Conversion failed. Please try again."
@@ -136,7 +127,7 @@ msgstr "Erreur de connexion"
 
 #: includes/class-vn-address-admin.php:173
 msgid "Are you sure you want to clear the cached server data?"
-msgstr "Voulez-vous vraiment vider les données du serveur mises en cache ?"
+msgstr "Voulez-vous vraiment vider les données du serveur mises en cache ?"
 
 #: includes/class-vn-address-admin.php:174
 msgid "Clearing..."
@@ -159,12 +150,7 @@ msgid ""
 "WooCommerce version is too old for this plugin's block checkout support. "
 "Update WooCommerce to 8.9+, or enable \"Cart and checkout shortcodes\" under "
 "%s."
-msgstr ""
-"Votre page de commande utilise le checkout par blocs de WooCommerce, mais "
-"votre version de WooCommerce est trop ancienne pour la prise en charge du "
-"checkout par blocs de cette extension. Mettez à jour WooCommerce vers la "
-"version 8.9 ou supérieure, ou activez \"Cart and checkout shortcodes\" sous "
-"%s."
+msgstr "Votre page de commande utilise le checkout par blocs de WooCommerce, mais votre version de WooCommerce est trop ancienne pour la prise en charge du checkout par blocs de cette extension. Mettez à jour WooCommerce vers la version 8.9 ou supérieure, ou activez « Cart and checkout shortcodes » sous %s."
 
 #: includes/class-vn-address-admin.php:201
 msgid ""
@@ -172,19 +158,15 @@ msgid ""
 "see Province/City and Ward/Commune fields for the current (post 1/7/2025) "
 "address structure. The legacy structure with District is only available on "
 "the Classic Checkout."
-msgstr ""
-"Votre page de commande utilise le checkout par blocs de WooCommerce. Les "
-"clients verront les champs Province/Ville et Commune/Quartier pour la "
-"structure d'adresse actuelle (après le 1er juillet 2025). L'ancienne "
-"structure avec District n'est disponible que sur le Checkout classique."
+msgstr "Votre page de commande utilise le checkout par blocs de WooCommerce. Les clients verront les champs Province/Ville et Commune/Quartier pour la structure d’adresse actuelle (après le 1er juillet 2025). L’ancienne structure avec District n’est disponible que sur le Checkout classique."
 
 #: includes/class-vn-address-admin.php:215
 msgid "Address Settings"
-msgstr "Paramètres d'adresse"
+msgstr "Paramètres d’adresse"
 
 #: includes/class-vn-address-admin.php:220
 msgid "Default Address Structure"
-msgstr "Structure d'adresse par défaut"
+msgstr "Structure d’adresse par défaut"
 
 #: includes/class-vn-address-admin.php:225
 msgid "New structure (After 1/7/2025) - 34 provinces"
@@ -200,9 +182,7 @@ msgstr "Ancienne structure (avant le 1/7/2025) - 63 provinces"
 msgid ""
 "Choose the default address structure for the checkout form. Customers can "
 "change it when placing an order. %s"
-msgstr ""
-"Choisissez la structure d'adresse par défaut pour le formulaire de commande. "
-"Les clients peuvent la modifier lors de la commande. %s"
+msgstr "Choisissez la structure d’adresse par défaut pour le formulaire de commande. Les clients peuvent la modifier lors de la commande. %s"
 
 #: includes/class-vn-address-admin.php:236
 msgid "Learn more"
@@ -216,9 +196,7 @@ msgstr "Listes déroulantes avec recherche"
 msgid ""
 "Make the Province/City, District, and Ward fields searchable (type to "
 "filter) on Classic Checkout"
-msgstr ""
-"Rendre les champs Province/Ville, District et Quartier consultables "
-"(filtrage par saisie) sur le Classic Checkout"
+msgstr "Rendre les champs Province/Ville, District et Quartier consultables (filtrage par saisie) sur le Classic Checkout"
 
 #: includes/class-vn-address-admin.php:258
 msgid ""
@@ -227,13 +205,7 @@ msgid ""
 "or another plugin visibly conflicts with it - the fields still work normally "
 "as plain dropdowns either way. Only affects Classic Checkout; Block Checkout "
 "already has its own searchable ward field."
-msgstr ""
-"Utilise le composant Select2 déjà fourni avec WooCommerce, sans script "
-"supplémentaire, pour une bonne compatibilité avec votre thème. Désactivez "
-"cette option si un thème ou une autre extension entre visiblement en conflit "
-"avec elle - les champs continuent de fonctionner normalement comme des "
-"listes déroulantes classiques. Ne concerne que le Classic Checkout ; le "
-"Block Checkout dispose déjà de son propre champ de quartier consultable."
+msgstr "Utilise le composant Select2 déjà fourni avec WooCommerce, sans script supplémentaire, pour une bonne compatibilité avec votre thème. Désactivez cette option si un thème ou une autre extension entre visiblement en conflit avec elle - les champs continuent de fonctionner normalement comme des listes déroulantes classiques. Ne concerne que le Classic Checkout ; le Block Checkout dispose déjà de son propre champ de quartier consultable."
 
 #: includes/class-vn-address-admin.php:265
 msgid "API Server"
@@ -246,16 +218,13 @@ msgid ""
 "published, without needing to update the plugin itself. Checkout still works "
 "even if this is left blank or the server is temporarily unreachable - the "
 "plugin automatically falls back to the data bundled with the plugin."
-msgstr ""
-"Nous recommandons de conserver le serveur API par défaut de l'extension pour "
-"recevoir les dernières modifications des adresses administratives "
-"vietnamiennes."
+msgstr "Conservez l’adresse par défaut indiquée ici afin de recevoir les modifications administratives (changements de nom de province ou de commune, mises à jour de limites) dès leur publication, sans avoir à mettre à jour l’extension elle-même. Le passage en commande continue de fonctionner même si ce champ est laissé vide ou si le serveur est temporairement injoignable : l’extension revient alors automatiquement aux données fournies avec l’extension."
 
 #. translators: %s: link to the VietMap open data source
 #: includes/class-vn-address-admin.php:287
 #, php-format
 msgid "Administrative data provided by VietMap: %s."
-msgstr "Données administratives fournies par VietMap : %s."
+msgstr "Données administratives fournies par VietMap : %s."
 
 #. translators: %s: link to the self-hostable API server source code on GitHub
 #: includes/class-vn-address-admin.php:296
@@ -263,7 +232,7 @@ msgstr "Données administratives fournies par VietMap : %s."
 msgid ""
 "Prefer to run your own copy instead of relying on ours? The server is open "
 "source: %s."
-msgstr "Code source ouvert du service API : %s."
+msgstr "Vous préférez héberger votre propre copie plutôt que d’utiliser la nôtre ? Le serveur est open source : %s."
 
 #: includes/class-vn-address-admin.php:306
 msgid "Save Settings"
@@ -284,28 +253,17 @@ msgid ""
 "flagged for manual review instead of being guessed. Nothing is overwritten: "
 "the original address on every order stays exactly as submitted, and the "
 "converted result is saved alongside it."
-msgstr ""
-"Convertit les commandes existantes de l'ancienne structure d'adresse vers la "
-"nouvelle en comparant chaque commande à la table de conversion ancien → "
-"nouveau fournie avec l'extension (basée sur les données de correspondance "
-"administrative publiées par VietMap, pas un appel API en direct - cela "
-"s'exécute entièrement sur votre serveur, sans aucune requête réseau, même si "
-"un serveur API est configuré ci-dessus). La plupart des communes sont "
-"converties automatiquement ; un petit nombre ayant été scindées en plusieurs "
-"nouvelles communes lors de la fusion sont signalées pour vérification "
-"manuelle plutôt que devinées. Rien n'est écrasé : l'adresse d'origine de "
-"chaque commande reste exactement telle que soumise, et le résultat de la "
-"conversion est enregistré à côté."
+msgstr "Convertit les commandes existantes de l’ancienne structure d’adresse vers la nouvelle en comparant chaque commande à la table de conversion ancien → nouveau fournie avec l’extension (basée sur les données de correspondance administrative publiées par VietMap, pas un appel API en direct - cela s’exécute entièrement sur votre serveur, sans aucune requête réseau, même si un serveur API est configuré ci-dessus). La plupart des communes sont converties automatiquement ; un petit nombre ayant été scindées en plusieurs nouvelles communes lors de la fusion sont signalées pour vérification manuelle plutôt que devinées. Rien n’est écrasé : l’adresse d’origine de chaque commande reste exactement telle que soumise, et le résultat de la conversion est enregistré à côté."
 
 #: includes/class-vn-address-admin.php:334
 msgid "Address Data"
-msgstr "Données d'adresse"
+msgstr "Données d’adresse"
 
 #. translators: %s: link to the VietMap data source
 #: includes/class-vn-address-admin.php:340
 #, php-format
 msgid "Bundled with the plugin, no external API required. Source: %s."
-msgstr "Fournies avec l'extension, aucune API externe requise. Source : %s."
+msgstr "Fournies avec l’extension, aucune API externe requise. Source : %s."
 
 #: includes/class-vn-address-admin.php:348
 msgid "Support"
@@ -313,7 +271,7 @@ msgstr "Assistance"
 
 #: includes/class-vn-address-admin.php:349
 msgid "Need help? Contact us."
-msgstr "Besoin d'aide ? Contactez-nous."
+msgstr "Besoin d’aide ? Contactez-nous."
 
 #: includes/class-vn-address-admin.php:351
 msgid "Contact Support"
@@ -321,15 +279,15 @@ msgstr "Contacter le support"
 
 #: includes/class-vn-address-admin.php:356
 msgid "Plugin Information"
-msgstr "Informations sur l'extension"
+msgstr "Informations sur l’extension"
 
 #: includes/class-vn-address-admin.php:358
 msgid "Version:"
-msgstr "Version :"
+msgstr "Version :"
 
 #: includes/class-vn-address-admin.php:359
 msgid "Structure:"
-msgstr "Structure :"
+msgstr "Structure :"
 
 #: includes/class-vn-address-admin.php:359
 msgid "New (34 provinces)"
@@ -341,11 +299,11 @@ msgstr "Ancienne (63 provinces)"
 
 #: includes/class-vn-address-admin.php:360
 msgid "Author:"
-msgstr "Auteur :"
+msgstr "Auteur :"
 
 #: includes/class-vn-address-admin.php:361
 msgid "Website:"
-msgstr "Site web :"
+msgstr "Site web :"
 
 #. translators: 1: number of provinces, 2: number of wards
 #: includes/class-vn-address-admin.php:383
@@ -358,9 +316,7 @@ msgstr "%1$d provinces, %2$d communes chargées (nouvelle structure)."
 #, php-format
 msgid ""
 "API Server: %s (falls back to bundled data automatically if unreachable)."
-msgstr ""
-"Serveur API : %s (revient automatiquement aux données fournies si "
-"injoignable)."
+msgstr "Serveur API : %s (revient automatiquement aux données fournies si injoignable)."
 
 #: includes/class-vn-address-admin.php:405
 #: includes/class-vn-address-admin.php:443
@@ -381,11 +337,11 @@ msgstr "Le serveur a répondu, mais pas dans le format attendu"
 
 #: includes/class-vn-address-admin.php:434
 msgid "Connection successful!"
-msgstr "Connexion réussie !"
+msgstr "Connexion réussie !"
 
 #: includes/class-vn-address-admin.php:449
 msgid "Cache cleared successfully!"
-msgstr "Cache vidé avec succès !"
+msgstr "Cache vidé avec succès !"
 
 #: includes/class-vn-address-blocks.php:102
 #: includes/class-vn-address-checkout.php:162
@@ -405,13 +361,11 @@ msgstr "Code de la commune"
 msgid ""
 "Please select a valid Ward/Commune from the list for the chosen Province/"
 "City."
-msgstr ""
-"Veuillez sélectionner une Commune/Quartier valide dans la liste "
-"correspondant à la Province/Ville choisie."
+msgstr "Veuillez sélectionner une Commune/Quartier valide dans la liste correspondant à la Province/Ville choisie."
 
 #: includes/class-vn-address-blocks.php:178
 msgid "Select a Province/City first"
-msgstr "Veuillez d'abord sélectionner une Province/Ville"
+msgstr "Veuillez d’abord sélectionner une Province/Ville"
 
 #: includes/class-vn-address-blocks.php:179
 msgid "No matches found"
@@ -466,7 +420,7 @@ msgstr "Saisissez votre adresse e-mail"
 
 #: includes/class-vn-address-checkout.php:146
 msgid "Choose Address Entry Method"
-msgstr "Choisissez le mode de saisie de l'adresse"
+msgstr "Choisissez le mode de saisie de l’adresse"
 
 #: includes/class-vn-address-checkout.php:152
 msgid "New address (Province/City → Ward)"
@@ -504,13 +458,11 @@ msgstr "Notes de commande"
 msgid ""
 "Notes about your order, e.g. delivery time or more detailed delivery "
 "instructions."
-msgstr ""
-"Notes concernant votre commande, par exemple l'heure de livraison ou des "
-"instructions de livraison plus détaillées."
+msgstr "Notes concernant votre commande, par exemple l’heure de livraison ou des instructions de livraison plus détaillées."
 
 #: includes/class-vn-address-checkout.php:317
 msgid "Vietnamese Address Information"
-msgstr "Informations sur l'adresse vietnamienne"
+msgstr "Informations sur l’adresse vietnamienne"
 
 #: includes/class-vn-address-checkout.php:320
 msgid "Billing Address"
@@ -519,12 +471,12 @@ msgstr "Adresse de facturation"
 #: includes/class-vn-address-checkout.php:323
 #: includes/class-vn-address-checkout.php:335
 msgid "Province/City:"
-msgstr "Province/Ville :"
+msgstr "Province/Ville :"
 
 #: includes/class-vn-address-checkout.php:326
 #: includes/class-vn-address-checkout.php:338
 msgid "Ward:"
-msgstr "Commune :"
+msgstr "Commune :"
 
 #: includes/class-vn-address-checkout.php:332
 msgid "Shipping Address"
@@ -534,31 +486,25 @@ msgstr "Adresse de livraison"
 #: includes/class-vn-address-converter.php:156
 #, php-format
 msgid "Order #%d: missing address data"
-msgstr "Commande #%d : données d'adresse manquantes"
+msgstr "Commande n°%d : données d’adresse manquantes"
 
 #. translators: %d: order ID.
 #: includes/class-vn-address-converter.php:172
 #, php-format
 msgid "Order #%d: multiple possible new wards, needs manual review"
-msgstr ""
-"Commande n°%d : plusieurs nouvelles communes possibles, vérification "
-"manuelle requise"
+msgstr "Commande n°%d : plusieurs nouvelles communes possibles, vérification manuelle requise"
 
 #. translators: %d: order ID.
 #: includes/class-vn-address-converter.php:179
 #, php-format
 msgid "Order #%d: no matching ward found in the conversion table"
-msgstr ""
-"Commande n°%d : aucune commune correspondante trouvée dans la table de "
-"conversion"
+msgstr "Commande n°%d : aucune commune correspondante trouvée dans la table de conversion"
 
 #: vn-address-woocommerce.php:50
 msgid ""
 "Vietnam Address for WooCommerce requires WooCommerce to be installed and "
 "activated."
-msgstr ""
-"Vietnam Address for WooCommerce nécessite que WooCommerce soit installé et "
-"activé."
+msgstr "Vietnam Address for WooCommerce nécessite que WooCommerce soit installé et activé."
 
 #: vn-address-woocommerce.php:115
 msgid "Settings"

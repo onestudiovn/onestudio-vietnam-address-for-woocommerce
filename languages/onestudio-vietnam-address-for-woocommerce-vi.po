@@ -20,7 +20,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: vn-address-woocommerce.php
 msgid "OneStudio Vietnam Address for WooCommerce"
-msgstr "OneStudio Vietnam Address for WooCommerce"
+msgstr "OneStudio Địa chỉ Việt Nam cho WooCommerce"
 
 #. Plugin URI of the plugin
 #: vn-address-woocommerce.php
@@ -71,7 +71,7 @@ msgstr "WooCommerce > Settings > Advanced > Features"
 
 #: includes/class-vn-address-admin.php:97
 msgid "Vietnam Address for WooCommerce"
-msgstr "Vietnam Address for WooCommerce"
+msgstr "Địa chỉ Việt Nam cho WooCommerce"
 
 #: includes/class-vn-address-admin.php:98
 msgid "Vietnam Address"
@@ -207,7 +207,7 @@ msgstr "Tìm hiểu thêm"
 
 #: includes/class-vn-address-admin.php:245
 msgid "Searchable Dropdowns"
-msgstr "Ô chọn có tìm kiếm"
+msgstr "Danh sách chọn có tìm kiếm"
 
 #: includes/class-vn-address-admin.php:255
 msgid ""
@@ -242,9 +242,7 @@ msgid ""
 "published, without needing to update the plugin itself. Checkout still works "
 "even if this is left blank or the server is temporarily unreachable - the "
 "plugin automatically falls back to the data bundled with the plugin."
-msgstr ""
-"Nên giữ mặc định API server của plugin để nhận các thay đổi mới nhất về địa "
-"chỉ hành chính Việt Nam."
+msgstr "Giữ địa chỉ mặc định để tự động cập nhật các thay đổi về địa chỉ (như đổi tên Xã/Phường hoặc cập nhật ranh giới) ngay khi được công bố mà không cần cập nhật plugin. Thanh toán vẫn hoạt động nếu để trống hoặc máy chủ tạm thời không truy cập được, vì plugin sẽ tự động sử dụng dữ liệu có sẵn."
 
 #. translators: %s: link to the VietMap open data source
 #: includes/class-vn-address-admin.php:287
@@ -258,7 +256,7 @@ msgstr "Dữ liệu hành chính được cung cấp bởi VietMap: %s."
 msgid ""
 "Prefer to run your own copy instead of relying on ours? The server is open "
 "source: %s."
-msgstr "Mã nguồn mở API Service: %s."
+msgstr "Bạn muốn tự chạy phiên bản của mình thay vì sử dụng máy chủ của chúng tôi? Xem mã nguồn mở API Service: %s."
 
 #: includes/class-vn-address-admin.php:306
 msgid "Save Settings"
@@ -279,9 +277,7 @@ msgid ""
 "flagged for manual review instead of being guessed. Nothing is overwritten: "
 "the original address on every order stays exactly as submitted, and the "
 "converted result is saved alongside it."
-msgstr ""
-"Chuyển đổi các đơn hàng hiện có từ cấu trúc địa chỉ cũ sang địa chỉ mới, bảo "
-"toàn cả 2 dữ liệu địa chỉ cũ và mới."
+msgstr "Chuyển đổi các đơn hàng hiện có từ cấu trúc địa chỉ cũ sang cấu trúc mới bằng cách đối chiếu từng đơn hàng với bảng chuyển đổi cũ → mới được tích hợp sẵn (dựa trên dữ liệu phân chia đơn vị hành chính do VietMap công bố, không gọi API trực tiếp). Quá trình này chạy hoàn toàn trên máy chủ của bạn, không gửi yêu cầu mạng, kể cả khi đã cấu hình API Server ở trên.\nHầu hết Xã/Phường sẽ được tự động chuyển đổi. Một số ít trường hợp bị tách thành nhiều Xã/Phường mới trong quá trình sáp nhập sẽ được đánh dấu để kiểm tra thủ công thay vì tự động đoán.\nKhông có dữ liệu nào bị ghi đè: địa chỉ gốc của mỗi đơn hàng vẫn được giữ nguyên, còn địa chỉ sau khi chuyển đổi sẽ được lưu riêng."
 
 #: includes/class-vn-address-admin.php:334
 msgid "Address Data"
@@ -291,7 +287,7 @@ msgstr "Dữ liệu địa chỉ"
 #: includes/class-vn-address-admin.php:340
 #, php-format
 msgid "Bundled with the plugin, no external API required. Source: %s."
-msgstr "Đóng gói sẵn trong plugin, không cần API bên ngoài. Nguồn dữ liệu: %s."
+msgstr "Được tích hợp sẵn trong plugin, không cần API bên ngoài. Nguồn: %s."
 
 #: includes/class-vn-address-admin.php:348
 msgid "Support"
@@ -344,9 +340,7 @@ msgstr "Đã tải %1$d tỉnh thành, %2$d xã/phường (cấu trúc mới)."
 #, php-format
 msgid ""
 "API Server: %s (falls back to bundled data automatically if unreachable)."
-msgstr ""
-"API Server: %s (tự động quay lại dùng dữ liệu đóng gói sẵn nếu không kết nối "
-"được)."
+msgstr "API Server: %s (tự động quay lại dùng dữ liệu tích hợp sẵn nếu không kết nối được)."
 
 #: includes/class-vn-address-admin.php:405
 #: includes/class-vn-address-admin.php:443
