@@ -3,7 +3,7 @@
  * Plugin Name: OneStudio Vietnam Address for WooCommerce
  * Plugin URI: https://onestudio.vn/plugins/vietnam-address-woocommerce
  * Description: Integrates the latest Vietnamese administrative addresses into WooCommerce. Supports converting old addresses to new addresses.
- * Version: 1.1.6
+ * Version: 1.1.7
  * Author: OneStudio
  * Author URI: https://onestudio.vn
  * Text Domain: onestudio-vietnam-address-for-woocommerce
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('VN_ADDRESS_WC_VERSION', '1.1.6');
+define('VN_ADDRESS_WC_VERSION', '1.1.7');
 define('VN_ADDRESS_WC_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('VN_ADDRESS_WC_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('VN_ADDRESS_WC_PLUGIN_BASENAME', plugin_basename(__FILE__));

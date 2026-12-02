@@ -24,6 +24,16 @@ jQuery(document).ready(function($) {
         $select.selectWoo({ width: '100%' });
     }
 
+    /**
+     * Enhances a <select> only if it isn't already, leaving an existing
+     * widget (possibly open, possibly focused) untouched.
+     */
+    function ensureEnhanced($select) {
+        if ($select.length && !$select.data('select2')) {
+            enhanceSelect($select);
+        }
+    }
+
     const VNAddress = {
         init: function() {
             // Check structure selector value first, fallback to default from settings
@@ -52,7 +62,32 @@ jQuery(document).ready(function($) {
             enhanceSelect($('#billing_ward'));
             enhanceSelect($('#shipping_ward'));
         },
-        
+
+        /**
+         * Runs after every checkout refresh. WooCommerce's own refresh only
+         * replaces the order review and payment sections, but some themes and
+         * plugins re-render the address fields too, so this rebuilds only what
+         * such a re-render replaced. Rebuilding every time closed a dropdown
+         * the customer had open and dropped keyboard focus, losing whatever
+         * they were typing, and binding the events again on every refresh
+         * stacked a duplicate AJAX request onto each province change.
+         */
+        refresh: function() {
+            const $structureSelector = $('#address_structure');
+            if ($structureSelector.length) {
+                this.structure = $structureSelector.val() || this.structure;
+            }
+
+            this.updateStructureDisplay();
+            this.loadProvinces();
+
+            ensureEnhanced($structureSelector);
+            ensureEnhanced($('#billing_province'));
+            ensureEnhanced($('#shipping_province'));
+            ensureEnhanced($('#billing_ward'));
+            ensureEnhanced($('#shipping_ward'));
+        },
+
         bindEvents: function() {
             const self = this;
 
@@ -190,8 +225,8 @@ jQuery(document).ready(function($) {
                 $('.vn-address-old-only').addClass('show');
                 // Enhance now it's visible, so it's styled consistently even
                 // before a province is picked and real districts load in.
-                enhanceSelect($('#billing_district'));
-                enhanceSelect($('#shipping_district'));
+                ensureEnhanced($('#billing_district'));
+                ensureEnhanced($('#shipping_district'));
                 
                 // Update label to show required
                 $('#billing_district_field label .optional').remove();
@@ -203,20 +238,20 @@ jQuery(document).ready(function($) {
                     $('#shipping_district_field label').append(' <abbr class="required" title="' + escapeHtml(vnAddress.i18n.required) + '">*</abbr>');
                 }
                 
-                // OLD structure: Province full width, District + Ward same row
+                // OLD structure: Province full width, District + Ward same
+                // row. Widths come from WooCommerce's form-row-* classes, so
+                // the theme's own checkout layout (float or grid) applies.
                 $('#billing_province_field, #shipping_province_field')
                     .removeClass('form-row-first')
-                    .addClass('form-row-wide')
-                    .css({'width': '100%', 'float': 'none', 'clear': 'both'});
-                
+                    .addClass('form-row-wide');
+
                 $('#billing_district_field, #shipping_district_field')
-                    .addClass('form-row-first')
-                    .css({'width': '48%', 'float': 'left', 'clear': 'left', 'margin-right': '4%'});
-                
+                    .removeClass('form-row-last')
+                    .addClass('form-row-first');
+
                 $('#billing_ward_field, #shipping_ward_field')
-                    .addClass('form-row-last')
-                    .css({'width': '48%', 'float': 'right', 'clear': 'none'});
-                
+                    .addClass('form-row-last');
+
             } else {
                 // Hide district fields
                 $('#billing_district_field, #shipping_district_field').hide();
@@ -230,12 +265,14 @@ jQuery(document).ready(function($) {
                 // NEW structure: Province + Ward same row
                 $('#billing_province_field, #shipping_province_field')
                     .removeClass('form-row-wide')
-                    .addClass('form-row-first')
-                    .css({'width': '48%', 'float': 'left', 'clear': 'left', 'margin-right': '4%'});
-                
+                    .addClass('form-row-first');
+
+                $('#billing_district_field, #shipping_district_field')
+                    .removeClass('form-row-first')
+                    .addClass('form-row-last');
+
                 $('#billing_ward_field, #shipping_ward_field')
-                    .addClass('form-row-last')
-                    .css({'width': '48%', 'float': 'right', 'clear': 'none'});
+                    .addClass('form-row-last');
             }
         },
         
@@ -446,7 +483,7 @@ jQuery(document).ready(function($) {
     // Reinitialize on checkout update
     $(document.body).on('updated_checkout', function() {
         setTimeout(function() {
-            VNAddress.init();
+            VNAddress.refresh();
         }, 500);
     });
 });

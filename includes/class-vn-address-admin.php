@@ -386,6 +386,7 @@ class VN_Address_Admin {
             );
             ?>
         </p>
+        <?php if ('' !== $server_url) : ?>
         <p>
             <?php
             printf(
@@ -395,6 +396,7 @@ class VN_Address_Admin {
             );
             ?>
         </p>
+        <?php endif; ?>
         <?php
     }
     

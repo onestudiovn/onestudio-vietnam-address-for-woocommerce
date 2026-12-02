@@ -4,7 +4,7 @@ Tags: woocommerce, vietnam, address, checkout, provinces
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.6
+Stable tag: 1.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -130,6 +130,11 @@ Privacy Policy: https://onestudio.vn/privacy-policy/
 
 == Changelog ==
 
+= 1.1.7 =
+* Fixed the Province/City and Ward dropdowns being rebuilt after every checkout refresh. A dropdown the customer had open closed, keyboard focus was lost, and what they typed next (for example the street address right after picking a ward) went nowhere. Each refresh also bound the field events again, so every province change sent one more request than the last. Fields are now only rebuilt if a theme or plugin actually re-rendered them
+* Checkout fields no longer get fixed 48% widths from the plugin's stylesheet and inline styles. They use WooCommerce's own form-row-first/form-row-last/form-row-wide classes, so themes that lay out the checkout in a grid no longer show them squeezed into a quarter of the form
+* Leaving the "API Server" field blank now uses only the bundled data, as the readme and the External services section describe. Before, a blank field still contacted the default server. Installs that never saved the setting keep using the default server
+
 = 1.1.6 =
 * Renamed the plugin to "OneStudio Vietnam Address for WooCommerce" and updated the slug/Text Domain to `onestudio-vietnam-address-for-woocommerce`, per WordPress.org plugin review feedback that the previous name was too generic/descriptive to be sufficiently distinctive in the directory (an initial "OneWPStudio" choice was also rejected by the automated checker for containing the restricted term "wp")
 * Updated the Author/Author URI to OneStudio / https://onestudio.vn to match the new plugin identity
@@ -191,6 +196,9 @@ Privacy Policy: https://onestudio.vn/privacy-policy/
 * HPOS (High-Performance Order Storage) compatible
 
 == Upgrade Notice ==
+
+= 1.1.7 =
+Fixes lost typing and duplicate requests on Classic Checkout after picking a ward, and squeezed fields on themes with a grid checkout layout. A blank "API Server" field now really means bundled data only.
 
 = 1.1.6 =
 Plugin renamed to "OneStudio Vietnam Address for WooCommerce" (slug/text domain updated to match) per WordPress.org review feedback. No functional changes; just update normally.

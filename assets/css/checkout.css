@@ -31,67 +31,14 @@
     display: block !important;
 }
 
-/* Province and Ward on same row for NEW structure (no district) */
-.vn-address-province.form-row-first {
-    width: 48% !important;
-    float: left !important;
-    clear: left !important;
-    margin-right: 4% !important;
-}
-
-.vn-address-ward.form-row-last {
-    width: 48% !important;
-    float: right !important;
-    clear: none !important;
-    margin-right: 0 !important;
-}
-
-/* When OLD structure is active, adjust layout */
-/* Province becomes full width when district is shown */
-.vn-address-old-only.show {
-    /* District on same row with Ward */
-    width: 48% !important;
-    float: left !important;
-    clear: left !important;
-    margin-right: 4% !important;
-}
-
-/* Adjust Province to full width when district is visible */
-body:has(.vn-address-old-only.show) .vn-address-province.form-row-first {
-    width: 100% !important;
-    float: none !important;
-    clear: both !important;
-    margin-right: 0 !important;
-}
-
-/* Ward stays on right when district is shown */
-body:has(.vn-address-old-only.show) .vn-address-ward.form-row-last {
-    width: 48% !important;
-    float: right !important;
-    clear: none !important;
-}
-
-/* Full-width name field */
-#billing_first_name_field,
-#shipping_first_name_field {
-    width: 100% !important;
-    float: none !important;
-    clear: both !important;
-}
-
-/* Phone and Email on same row */
-#billing_phone_field {
-    width: 48% !important;
-    float: left !important;
-    clear: left !important;
-    margin-right: 4% !important;
-}
-
-#billing_email_field {
-    width: 48% !important;
-    float: right !important;
-    clear: none !important;
-    margin-right: 0 !important;
+/* Phone + Email, Province + Ward (District + Ward for the old structure)
+   share rows. Their widths come from WooCommerce's form-row-first, -last and
+   -wide classes, set in PHP and switched by checkout.js, so the theme's own
+   checkout layout applies whether it floats the rows or lays them out in a
+   grid. Fixed widths here shrank the fields inside a grid cell. */
+.vn-address-province.form-row-first,
+.vn-address-district.form-row-first {
+    clear: left;
 }
 
 /* Regular select styling */

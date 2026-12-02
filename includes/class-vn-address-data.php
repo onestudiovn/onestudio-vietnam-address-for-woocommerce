@@ -52,16 +52,20 @@ class VN_Address_Data {
     }
 
     /**
-     * The configured API Server, falling back to the plugin's own default
-     * whenever nothing has been saved yet - this keeps the settings field
-     * from ever appearing empty (which otherwise reads as "not connected"
-     * to anyone who hasn't customized it, and makes "Test Connection"
-     * confusingly fail with nothing to test against).
+     * The configured API Server. Nothing saved yet means the plugin's own
+     * default, so the settings field never looks unconfigured on a fresh
+     * install. A field the administrator saved blank means no server at all:
+     * only the bundled data is used, as the readme's External services
+     * section says.
      */
     public function get_server_url() {
-        $url = trim(get_option('vn_address_wc_server_url', ''));
+        $url = get_option('vn_address_wc_server_url', false);
 
-        return $url !== '' ? $url : self::DEFAULT_SERVER_URL;
+        if (false === $url) {
+            return self::DEFAULT_SERVER_URL;
+        }
+
+        return trim((string) $url);
     }
 
     /**
