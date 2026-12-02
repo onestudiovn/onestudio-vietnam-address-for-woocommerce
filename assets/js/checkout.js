@@ -18,7 +18,14 @@ jQuery(document).ready(function($) {
         if (!vnAddress.enableSelect2 || typeof $.fn.selectWoo === 'undefined' || !$select.length) {
             return;
         }
-        if ($select.data('select2')) {
+        const instance = $select.data('select2');
+        if (instance) {
+            // selectWoo's destroy leaves the widget's document-level keydown
+            // handler in place, and that handler only checks these two classes.
+            // Left on, a destroyed widget reopens on Space/Enter/Down typed
+            // anywhere on the page and throws, so the next pick never lands.
+            $select.selectWoo('close');
+            instance.$container.removeClass('select2-container--open select2-container--focus');
             $select.selectWoo('destroy');
         }
         $select.selectWoo({ width: '100%' });
