@@ -3,11 +3,11 @@
  * Vietnamese administrative address data.
  *
  * Reads from a bundled snapshot by default (works immediately after install,
- * no configuration needed). If a central data server URL is configured in
- * settings, that's tried first (with a short timeout and a local WordPress
- * transient cache) and the bundled snapshot is used as a fallback whenever
- * the server is unreachable or misconfigured - the plugin never breaks
- * checkout because of it.
+ * no configuration needed, no outside requests). If an administrator enters
+ * a data server address in settings, that's tried first (with a short
+ * timeout and a local WordPress transient cache) and the bundled snapshot is
+ * used as a fallback whenever the server is unreachable or misconfigured -
+ * the plugin never breaks checkout because of it.
  *
  * Data source: VietMap (https://github.com/vietmap-company/vietnam_administrative_address),
  * used under the VietMap Administrative Data License (see assets/data/LICENSE-vietmap-data.txt).
@@ -24,7 +24,13 @@ class VN_Address_Data {
 
     const UNREACHABLE_CACHE_SECONDS = 300;
     const SUCCESS_CACHE_SECONDS = 86400; // 1 day
-    const DEFAULT_SERVER_URL = 'https://api.onestudio.vn';
+
+    /**
+     * Server addresses earlier versions saved on activation, without the
+     * administrator choosing them. The 1.1.7 upgrade clears them; the
+     * onestudio.vn domain no longer exists.
+     */
+    const LEGACY_DEFAULT_SERVER_URLS = array('https://api.onestudio.vn', 'https://api.jungdev.com');
 
     public static function get_instance() {
         if (null === self::$instance) {
@@ -52,20 +58,12 @@ class VN_Address_Data {
     }
 
     /**
-     * The configured API Server. Nothing saved yet means the plugin's own
-     * default, so the settings field never looks unconfigured on a fresh
-     * install. A field the administrator saved blank means no server at all:
-     * only the bundled data is used, as the readme's External services
-     * section says.
+     * The data server an administrator entered in settings, or '' (the
+     * default): only the bundled data is used and nothing is requested from
+     * outside the site.
      */
     public function get_server_url() {
-        $url = get_option('vn_address_wc_server_url', false);
-
-        if (false === $url) {
-            return self::DEFAULT_SERVER_URL;
-        }
-
-        return trim((string) $url);
+        return trim((string) get_option('vn_address_wc_server_url', ''));
     }
 
     /**

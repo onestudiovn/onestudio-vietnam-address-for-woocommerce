@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: OneStudio Vietnam Address for WooCommerce 1.1.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/onestudio-vietnam-"
 "address-for-woocommerce\n"
-"POT-Creation-Date: 2026-08-24T03:43:39+00:00\n"
+"POT-Creation-Date: 2026-12-02T04:21:32+00:00\n"
 "PO-Revision-Date: 2026-08-16T07:30:43+00:00\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Japanese <LL@li.org>\n"
@@ -24,15 +24,19 @@ msgstr "OneStudio Vietnam Address for WooCommerce"
 
 #. Plugin URI of the plugin
 #: vn-address-woocommerce.php
-msgid "https://onestudio.vn/plugins/vietnam-address-woocommerce"
-msgstr "https://onestudio.vn/plugins/vietnam-address-woocommerce"
+msgid ""
+"https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/"
+msgstr ""
+"https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/"
 
 #. Description of the plugin
 #: vn-address-woocommerce.php
 msgid ""
 "Integrates the latest Vietnamese administrative addresses into WooCommerce. "
 "Supports converting old addresses to new addresses."
-msgstr "最新のベトナム行政住所を WooCommerce に統合します。旧住所から新住所への変換にも対応しています。"
+msgstr ""
+"最新のベトナム行政住所を WooCommerce に統合します。旧住所から新住所への変換に"
+"も対応しています。"
 
 #. Author of the plugin
 #: vn-address-woocommerce.php
@@ -41,8 +45,8 @@ msgstr "OneStudio"
 
 #. Author URI of the plugin
 #: vn-address-woocommerce.php
-msgid "https://onestudio.vn"
-msgstr "https://onestudio.vn"
+msgid "https://github.com/onestudiovn"
+msgstr "https://github.com/onestudiovn"
 
 #: includes/class-vn-address-admin.php:81
 msgid "VN Address for WooCommerce"
@@ -56,7 +60,11 @@ msgid ""
 "WooCommerce version is too old for this plugin's block checkout support. "
 "Update WooCommerce to 8.9+, or enable \"Cart and checkout shortcodes\" under "
 "%s to use the Classic Checkout instead."
-msgstr "チェックアウトページは WooCommerce のブロックチェックアウトを使用していますが、WooCommerce のバージョンが古いため、このプラグインのブロックチェックアウトに対応していません。WooCommerce を8.9以上に更新するか、%s で「Cart and checkout shortcodes」を有効にしてクラシックチェックアウトを使用してください。"
+msgstr ""
+"チェックアウトページは WooCommerce のブロックチェックアウトを使用しています"
+"が、WooCommerce のバージョンが古いため、このプラグインのブロックチェックアウ"
+"トに対応していません。WooCommerce を8.9以上に更新するか、%s で「Cart and "
+"checkout shortcodes」を有効にしてクラシックチェックアウトを使用してください。"
 
 #: includes/class-vn-address-admin.php:86
 #: includes/class-vn-address-admin.php:193
@@ -150,7 +158,11 @@ msgid ""
 "WooCommerce version is too old for this plugin's block checkout support. "
 "Update WooCommerce to 8.9+, or enable \"Cart and checkout shortcodes\" under "
 "%s."
-msgstr "チェックアウトページは WooCommerce のブロックチェックアウトを使用していますが、WooCommerce のバージョンが古いため、このプラグインのブロックチェックアウトに対応していません。WooCommerce を8.9以上に更新するか、%s で「Cart and checkout shortcodes」を有効にしてください。"
+msgstr ""
+"チェックアウトページは WooCommerce のブロックチェックアウトを使用しています"
+"が、WooCommerce のバージョンが古いため、このプラグインのブロックチェックアウ"
+"トに対応していません。WooCommerce を8.9以上に更新するか、%s で「Cart and "
+"checkout shortcodes」を有効にしてください。"
 
 #: includes/class-vn-address-admin.php:201
 msgid ""
@@ -158,7 +170,11 @@ msgid ""
 "see Province/City and Ward/Commune fields for the current (post 1/7/2025) "
 "address structure. The legacy structure with District is only available on "
 "the Classic Checkout."
-msgstr "チェックアウトページは WooCommerce のブロックチェックアウトを使用しています。お客様には現行 (2025年7月1日以降) の住所構造に基づく省/市および村/区の入力欄が表示されます。区を含む旧構造はクラシックチェックアウトでのみご利用いただけます。"
+msgstr ""
+"チェックアウトページは WooCommerce のブロックチェックアウトを使用しています。"
+"お客様には現行 (2025年7月1日以降) の住所構造に基づく省/市および村/区の入力欄"
+"が表示されます。区を含む旧構造はクラシックチェックアウトでのみご利用いただけ"
+"ます。"
 
 #: includes/class-vn-address-admin.php:215
 msgid "Address Settings"
@@ -198,7 +214,9 @@ msgstr "検索可能なドロップダウン"
 msgid ""
 "Make the Province/City, District, and Ward fields searchable (type to "
 "filter) on Classic Checkout"
-msgstr "クラシックチェックアウトの省・市、郡、区・村フィールドを検索可能にする (入力して絞り込み)"
+msgstr ""
+"クラシックチェックアウトの省・市、郡、区・村フィールドを検索可能にする (入力"
+"して絞り込み)"
 
 #: includes/class-vn-address-admin.php:258
 msgid ""
@@ -207,7 +225,12 @@ msgid ""
 "or another plugin visibly conflicts with it - the fields still work normally "
 "as plain dropdowns either way. Only affects Classic Checkout; Block Checkout "
 "already has its own searchable ward field."
-msgstr "WooCommerce にすでに同梱されている Select2 を使用するため、追加スクリプトなしでテーマとの互換性が高くなります。テーマや他のプラグインと表示上の競合が見られる場合はこの設定をオフにしてください。フィールドは通常の選択欄として問題なく機能します。クラシックチェックアウトのみに影響し、ブロックチェックアウトにはすでに独自の検索可能な区・村フィールドがあります。"
+msgstr ""
+"WooCommerce にすでに同梱されている Select2 を使用するため、追加スクリプトなし"
+"でテーマとの互換性が高くなります。テーマや他のプラグインと表示上の競合が見ら"
+"れる場合はこの設定をオフにしてください。フィールドは通常の選択欄として問題な"
+"く機能します。クラシックチェックアウトのみに影響し、ブロックチェックアウトに"
+"はすでに独自の検索可能な区・村フィールドがあります。"
 
 #: includes/class-vn-address-admin.php:265
 msgid "API Server"
@@ -215,12 +238,12 @@ msgstr "API サーバー"
 
 #: includes/class-vn-address-admin.php:281
 msgid ""
-"Keep the default address filled in here to get administrative address "
-"changes (province/ward renames, boundary updates) as soon as they're "
-"published, without needing to update the plugin itself. Checkout still works "
-"even if this is left blank or the server is temporarily unreachable - the "
-"plugin automatically falls back to the data bundled with the plugin."
-msgstr "ここにデフォルトのアドレスを入力しておくと、行政区域の変更 (省・村の名称変更、境界の更新) が公開されるとすぐに、プラグイン自体を更新しなくても反映されます。この項目を空欄のままにした場合や、サーバーに一時的に接続できない場合でも、チェックアウトは問題なく動作します。プラグインは自動的に同梱データにフォールバックします。"
+"Leave this blank to use only the address data bundled with the plugin, which "
+"is updated with each plugin release. To get administrative changes (province/"
+"ward renames, boundary updates) without waiting for a plugin update, enter "
+"the address of a data server you run. If that server is unreachable, "
+"checkout falls back to the bundled data automatically."
+msgstr ""
 
 #. translators: %s: link to the VietMap open data source
 #: includes/class-vn-address-admin.php:287
@@ -231,10 +254,8 @@ msgstr "行政データは VietMap より提供されています: %s。"
 #. translators: %s: link to the self-hostable API server source code on GitHub
 #: includes/class-vn-address-admin.php:296
 #, php-format
-msgid ""
-"Prefer to run your own copy instead of relying on ours? The server is open "
-"source: %s."
-msgstr "独自のサーバーを運用したいですか ?この API サーバーはオープンソースです: %s。"
+msgid "The data server is open source, so you can run your own copy: %s."
+msgstr ""
 
 #: includes/class-vn-address-admin.php:306
 msgid "Save Settings"
@@ -255,7 +276,14 @@ msgid ""
 "flagged for manual review instead of being guessed. Nothing is overwritten: "
 "the original address on every order stays exactly as submitted, and the "
 "converted result is saved alongside it."
-msgstr "既存の注文を旧住所構造から新住所構造へ変換します。各注文を同梱の旧→新変換テーブル (VietMap が公開した行政マッピングデータに基づくもので、ライブ API 呼び出しではありません - 上で API サーバーを設定していても、この処理はすべてお使いのサーバー上でネットワークリクエストなしに実行されます) と照合します。ほとんどの村/区は自動的に変換されます。合併時に複数の新しい村/区に分割された一部のケースは、推測せずに手動確認の対象としてフラグが立てられます。何も上書きされません: 各注文の元の住所は送信時のまま保持され、変換結果は別に保存されます。"
+msgstr ""
+"既存の注文を旧住所構造から新住所構造へ変換します。各注文を同梱の旧→新変換テー"
+"ブル (VietMap が公開した行政マッピングデータに基づくもので、ライブ API 呼び出"
+"しではありません - 上で API サーバーを設定していても、この処理はすべてお使い"
+"のサーバー上でネットワークリクエストなしに実行されます) と照合します。ほとん"
+"どの村/区は自動的に変換されます。合併時に複数の新しい村/区に分割された一部の"
+"ケースは、推測せずに手動確認の対象としてフラグが立てられます。何も上書きされ"
+"ません: 各注文の元の住所は送信時のまま保持され、変換結果は別に保存されます。"
 
 #: includes/class-vn-address-admin.php:334
 msgid "Address Data"
@@ -314,34 +342,42 @@ msgid "%1$d provinces, %2$d wards loaded (new structure)."
 msgstr "%1$d の省、%2$d の村/区を読み込みました (新構造)。"
 
 #. translators: %s: configured server URL
-#: includes/class-vn-address-admin.php:393
+#: includes/class-vn-address-admin.php:394
 #, php-format
 msgid ""
 "API Server: %s (falls back to bundled data automatically if unreachable)."
-msgstr "API サーバー: %s (接続できない場合は自動的に同梱データにフォールバックします)。"
+msgstr ""
+"API サーバー: %s (接続できない場合は自動的に同梱データにフォールバックしま"
+"す)。"
 
-#: includes/class-vn-address-admin.php:405
-#: includes/class-vn-address-admin.php:443
-#: includes/class-vn-address-admin.php:461
-#: includes/class-vn-address-admin.php:480
+#: includes/class-vn-address-admin.php:407
+#: includes/class-vn-address-admin.php:445
+#: includes/class-vn-address-admin.php:463
+#: includes/class-vn-address-admin.php:482
 msgid "Permission denied"
 msgstr "権限がありません"
 
+#: includes/class-vn-address-admin.php:413
+msgid ""
+"Enter a server address first. With the field blank, the plugin uses only its "
+"bundled data."
+msgstr ""
+
 #. translators: %d: HTTP status code
-#: includes/class-vn-address-admin.php:423
+#: includes/class-vn-address-admin.php:425
 #, php-format
 msgid "Server responded with HTTP %d"
 msgstr "サーバーが HTTP %d を返しました"
 
-#: includes/class-vn-address-admin.php:430
+#: includes/class-vn-address-admin.php:432
 msgid "Server responded, but not in the expected format"
 msgstr "サーバーから応答がありましたが、想定した形式ではありません"
 
-#: includes/class-vn-address-admin.php:434
+#: includes/class-vn-address-admin.php:436
 msgid "Connection successful!"
 msgstr "接続に成功しました !"
 
-#: includes/class-vn-address-admin.php:449
+#: includes/class-vn-address-admin.php:451
 msgid "Cache cleared successfully!"
 msgstr "キャッシュを正常にクリアしました !"
 
@@ -506,16 +542,18 @@ msgstr "注文 #%d: 変換テーブルに一致する村/区が見つかりま�
 msgid ""
 "Vietnam Address for WooCommerce requires WooCommerce to be installed and "
 "activated."
-msgstr "Vietnam Address for WooCommerce を使用するには WooCommerce のインストールと有効化が必要です。"
+msgstr ""
+"Vietnam Address for WooCommerce を使用するには WooCommerce のインストールと有"
+"効化が必要です。"
 
-#: vn-address-woocommerce.php:115
+#: vn-address-woocommerce.php:145
 msgid "Settings"
 msgstr "設定"
 
-#: vn-address-woocommerce.php:192
+#: vn-address-woocommerce.php:222
 msgid "Province code is required"
 msgstr "省コードが必要です"
 
-#: vn-address-woocommerce.php:207
+#: vn-address-woocommerce.php:237
 msgid "Parent code is required"
 msgstr "親コードが必要です"

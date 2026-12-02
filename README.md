@@ -43,4 +43,4 @@ GPLv2 or later — see [LICENSE](LICENSE).
 
 ## Support
 
-https://onestudio.vn
+https://wordpress.org/support/plugin/onestudio-vietnam-address-for-woocommerce/

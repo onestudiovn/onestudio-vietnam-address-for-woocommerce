@@ -25,7 +25,7 @@ This is an independent plugin, not affiliated with, endorsed by, or sponsored by
 * **Both Classic Checkout and Block Checkout supported**: see "Block Checkout support" below
 * **Searchable dropdowns**: Province/City, District, and Ward fields are searchable (type to filter) on Classic Checkout, using the Select2 library already bundled with WooCommerce - toggleable in settings if it ever conflicts with a theme
 * **Bundled data**: The full list of Provinces/Cities, Districts, and Wards (both structures) ships inside the plugin - works immediately after installation, no external API calls, no internet connection or API key required
-* **Central data server**: Defaults to `https://api.onestudio.vn` to receive administrative changes as soon as they're published, without needing a plugin update. Can be pointed at a self-hosted server instead, or left blank to use only the bundled data - however it's configured, the plugin always automatically falls back to the bundled data if the server is unreachable, so checkout is never interrupted
+* **Optional data server**: By default the plugin uses only its bundled data and makes no outside requests. To receive administrative changes without waiting for a plugin update, you can point it at a data server you run (the server is open source). If that server is unreachable, the plugin falls back to the bundled data, so checkout is never interrupted
 * **Automatic conversion**: Converts existing orders from the old address structure to the new one, using a bundled conversion table
 * **Friendly interface**: A complete, easy-to-use settings page inside WooCommerce Admin
 * **Admin display**: View detailed address information on the order edit screen
@@ -102,24 +102,21 @@ The plugin is designed to be compatible with most WooCommerce themes. If you run
 
 = What is the "API Server" field on the settings page? =
 
-This is where continuously-updated Vietnamese administrative address data is served from, defaulting to `https://api.onestudio.vn`. We recommend keeping this default so you receive administrative changes (renamings, province/ward mergers, etc.) as soon as they're published, without needing to update the plugin. Administrative data comes from VietMap (https://github.com/vietmap-company/vietnam_administrative_address).
+It is blank by default, and that is all most stores need: the plugin then uses only the address data bundled with it, which is updated with each plugin release. Administrative data comes from VietMap (https://github.com/vietmap-company/vietnam_administrative_address).
 
-This isn't a requirement: leaving this field blank, the plugin still works fully using the data bundled with the plugin, and if the server is unreachable for any reason, the plugin automatically falls back to the bundled data immediately - checkout is never interrupted because of this. If you'd rather be fully self-sufficient, you can self-host your own server based on the open-source code at https://github.com/onestudiovn/onestudio-vietnam-address-api-server and point the plugin at it.
+If you want administrative changes (renamings, province/ward mergers, etc.) without waiting for a plugin update, you can run your own data server from the open-source code at https://github.com/onestudiovn/onestudio-vietnam-address-api-server and enter its address here. If that server is ever unreachable, the plugin falls back to the bundled data immediately, so checkout is never interrupted.
 
 == External services ==
 
-This plugin can optionally connect to a central data server, `https://api.onestudio.vn`, operated by the plugin author (OneStudio, https://onestudio.vn), to fetch up-to-date Vietnamese administrative address data (provinces, wards, and old-to-new mapping tables) without requiring a plugin update whenever administrative boundaries change (renames, mergers, new codes).
+By default this plugin connects to no external service: all address data is bundled with it.
 
-What is sent: only administrative lookup codes (e.g. a province or ward code) as GET request query parameters. No personal data, customer information, or order data is ever sent to this service.
+It only connects to a server if a site administrator enters one in the "API Server" setting, normally a copy of the open-source data server (https://github.com/onestudiovn/onestudio-vietnam-address-api-server) that they run themselves. The plugin then fetches Vietnamese administrative address data (provinces, wards, and old-to-new mapping tables) from that server so administrative changes arrive without a plugin update.
 
-When it is used: when a customer loads the checkout page (to look up province/ward lists for the address autocomplete), when a site administrator clicks "Test Connection" on the plugin's settings page, and via a background cache-warming job that runs shortly after the API Server setting is saved (never automatically on plugin activation).
+What is sent: only administrative lookup codes (e.g. a province or ward code) as GET request query parameters. No personal data, customer information, or order data is ever sent.
 
-This connection is entirely optional. Leaving the "API Server" field blank, or if the server is temporarily unreachable, the plugin automatically and transparently falls back to the Vietnamese administrative address data bundled inside the plugin itself - checkout is never interrupted by this.
+When it is used: when a customer loads the checkout page (to look up province/ward lists for the address fields), when the administrator clicks "Test Connection" on the plugin's settings page, and via a background cache-warming job that runs shortly after the API Server setting is saved.
 
-Site owners who prefer not to connect to this service at all may run their own copy instead: the server is open source at https://github.com/onestudiovn/onestudio-vietnam-address-api-server.
-
-Terms of Service: https://onestudio.vn/terms-of-service/
-Privacy Policy: https://onestudio.vn/privacy-policy/
+If the configured server is unreachable, the plugin falls back to the bundled data, so checkout is never interrupted. The plugin author operates no data server of its own.
 
 == Screenshots ==
 
@@ -133,7 +130,8 @@ Privacy Policy: https://onestudio.vn/privacy-policy/
 = 1.1.7 =
 * Fixed the Province/City and Ward dropdowns being rebuilt after every checkout refresh. A dropdown the customer had open closed, keyboard focus was lost, and what they typed next (for example the street address right after picking a ward) went nowhere. Each refresh also bound the field events again, so every province change sent one more request than the last. Fields are now only rebuilt if a theme or plugin actually re-rendered them
 * Checkout fields no longer get fixed 48% widths from the plugin's stylesheet and inline styles. They use WooCommerce's own form-row-first/form-row-last/form-row-wide classes, so themes that lay out the checkout in a grid no longer show them squeezed into a quarter of the form
-* Leaving the "API Server" field blank now uses only the bundled data, as the readme and the External services section describe. Before, a blank field still contacted the default server. Installs that never saved the setting keep using the default server
+* The plugin no longer has a default data server and makes no outside requests unless an administrator enters a server address. The onestudio.vn domain behind the previous default no longer exists. Sites where an older version saved `https://api.onestudio.vn` (or, before 1.1.6, `https://api.jungdev.com`) switch to the bundled data automatically on update; any other address is kept. A blank "API Server" field now really means bundled data only, as the readme always said
+* Plugin URI, Author URI and the settings page's "Learn more", "Contact Support" and "Website" links now point to WordPress.org and GitHub instead of onestudio.vn
 
 = 1.1.6 =
 * Renamed the plugin to "OneStudio Vietnam Address for WooCommerce" and updated the slug/Text Domain to `onestudio-vietnam-address-for-woocommerce`, per WordPress.org plugin review feedback that the previous name was too generic/descriptive to be sufficiently distinctive in the directory (an initial "OneWPStudio" choice was also rejected by the automated checker for containing the restricted term "wp")
@@ -198,7 +196,7 @@ Privacy Policy: https://onestudio.vn/privacy-policy/
 == Upgrade Notice ==
 
 = 1.1.7 =
-Fixes lost typing and duplicate requests on Classic Checkout after picking a ward, and squeezed fields on themes with a grid checkout layout. A blank "API Server" field now really means bundled data only.
+Fixes lost typing and duplicate requests on Classic Checkout after picking a ward, and squeezed fields on themes with a grid checkout layout. The plugin no longer contacts any server by default (the old onestudio.vn server is gone); a saved default switches to the bundled data automatically.
 
 = 1.1.6 =
 Plugin renamed to "OneStudio Vietnam Address for WooCommerce" (slug/text domain updated to match) per WordPress.org review feedback. No functional changes; just update normally.
@@ -226,10 +224,10 @@ Initial release of the plugin.
 
 == Support ==
 
-If you need support, please visit https://onestudio.vn
+Please use the plugin's support forum on WordPress.org: https://wordpress.org/support/plugin/onestudio-vietnam-address-for-woocommerce/
 
 == Credits ==
 
-* Developed by OneStudio (https://onestudio.vn)
+* Developed by OneStudio (https://github.com/onestudiovn)
 * Vietnamese administrative address data provided by VietMap (https://github.com/vietmap-company/vietnam_administrative_address), used under the VietMap Administrative Data License
 * Built for WooCommerce

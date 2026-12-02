@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: OneStudio Vietnam Address for WooCommerce 1.1.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/onestudio-vietnam-"
 "address-for-woocommerce\n"
-"POT-Creation-Date: 2026-08-24T03:43:39+00:00\n"
+"POT-Creation-Date: 2026-12-02T04:21:32+00:00\n"
 "PO-Revision-Date: 2026-08-16T07:30:43+00:00\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Vietnamese <LL@li.org>\n"
@@ -24,8 +24,10 @@ msgstr "OneStudio Địa chỉ Việt Nam cho WooCommerce"
 
 #. Plugin URI of the plugin
 #: vn-address-woocommerce.php
-msgid "https://onestudio.vn/plugins/vietnam-address-woocommerce"
-msgstr "https://onestudio.vn/plugins/vietnam-address-woocommerce"
+msgid ""
+"https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/"
+msgstr ""
+"https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/"
 
 #. Description of the plugin
 #: vn-address-woocommerce.php
@@ -43,8 +45,8 @@ msgstr "OneStudio"
 
 #. Author URI of the plugin
 #: vn-address-woocommerce.php
-msgid "https://onestudio.vn"
-msgstr "https://onestudio.vn"
+msgid "https://github.com/onestudiovn"
+msgstr "https://github.com/onestudiovn"
 
 #: includes/class-vn-address-admin.php:81
 msgid "VN Address for WooCommerce"
@@ -237,12 +239,17 @@ msgstr "API Server"
 
 #: includes/class-vn-address-admin.php:281
 msgid ""
-"Keep the default address filled in here to get administrative address "
-"changes (province/ward renames, boundary updates) as soon as they're "
-"published, without needing to update the plugin itself. Checkout still works "
-"even if this is left blank or the server is temporarily unreachable - the "
-"plugin automatically falls back to the data bundled with the plugin."
-msgstr "Giữ địa chỉ mặc định để tự động cập nhật các thay đổi về địa chỉ (như đổi tên Xã/Phường hoặc cập nhật ranh giới) ngay khi được công bố mà không cần cập nhật plugin. Thanh toán vẫn hoạt động nếu để trống hoặc máy chủ tạm thời không truy cập được, vì plugin sẽ tự động sử dụng dữ liệu có sẵn."
+"Leave this blank to use only the address data bundled with the plugin, which "
+"is updated with each plugin release. To get administrative changes (province/"
+"ward renames, boundary updates) without waiting for a plugin update, enter "
+"the address of a data server you run. If that server is unreachable, "
+"checkout falls back to the bundled data automatically."
+msgstr ""
+"Để trống để chỉ dùng dữ liệu địa chỉ có sẵn trong plugin, được cập nhật theo "
+"mỗi phiên bản plugin. Muốn nhận thay đổi hành chính (đổi tên, điều chỉnh địa "
+"giới tỉnh/phường) mà không phải chờ bản cập nhật plugin, hãy nhập địa chỉ "
+"máy chủ dữ liệu do bạn tự vận hành. Nếu máy chủ đó không phản hồi, checkout "
+"tự động dùng dữ liệu có sẵn."
 
 #. translators: %s: link to the VietMap open data source
 #: includes/class-vn-address-admin.php:287
@@ -253,10 +260,8 @@ msgstr "Dữ liệu hành chính được cung cấp bởi VietMap: %s."
 #. translators: %s: link to the self-hostable API server source code on GitHub
 #: includes/class-vn-address-admin.php:296
 #, php-format
-msgid ""
-"Prefer to run your own copy instead of relying on ours? The server is open "
-"source: %s."
-msgstr "Bạn muốn tự chạy phiên bản của mình thay vì sử dụng máy chủ của chúng tôi? Xem mã nguồn mở API Service: %s."
+msgid "The data server is open source, so you can run your own copy: %s."
+msgstr "Máy chủ dữ liệu là mã nguồn mở, bạn có thể tự chạy một bản: %s."
 
 #: includes/class-vn-address-admin.php:306
 msgid "Save Settings"
@@ -277,7 +282,17 @@ msgid ""
 "flagged for manual review instead of being guessed. Nothing is overwritten: "
 "the original address on every order stays exactly as submitted, and the "
 "converted result is saved alongside it."
-msgstr "Chuyển đổi các đơn hàng hiện có từ cấu trúc địa chỉ cũ sang cấu trúc mới bằng cách đối chiếu từng đơn hàng với bảng chuyển đổi cũ → mới được tích hợp sẵn (dựa trên dữ liệu phân chia đơn vị hành chính do VietMap công bố, không gọi API trực tiếp). Quá trình này chạy hoàn toàn trên máy chủ của bạn, không gửi yêu cầu mạng, kể cả khi đã cấu hình API Server ở trên.\nHầu hết Xã/Phường sẽ được tự động chuyển đổi. Một số ít trường hợp bị tách thành nhiều Xã/Phường mới trong quá trình sáp nhập sẽ được đánh dấu để kiểm tra thủ công thay vì tự động đoán.\nKhông có dữ liệu nào bị ghi đè: địa chỉ gốc của mỗi đơn hàng vẫn được giữ nguyên, còn địa chỉ sau khi chuyển đổi sẽ được lưu riêng."
+msgstr ""
+"Chuyển đổi các đơn hàng hiện có từ cấu trúc địa chỉ cũ sang cấu trúc mới "
+"bằng cách đối chiếu từng đơn hàng với bảng chuyển đổi cũ → mới được tích hợp "
+"sẵn (dựa trên dữ liệu phân chia đơn vị hành chính do VietMap công bố, không "
+"gọi API trực tiếp). Quá trình này chạy hoàn toàn trên máy chủ của bạn, không "
+"gửi yêu cầu mạng, kể cả khi đã cấu hình API Server ở trên.\n"
+"Hầu hết Xã/Phường sẽ được tự động chuyển đổi. Một số ít trường hợp bị tách "
+"thành nhiều Xã/Phường mới trong quá trình sáp nhập sẽ được đánh dấu để kiểm "
+"tra thủ công thay vì tự động đoán.\n"
+"Không có dữ liệu nào bị ghi đè: địa chỉ gốc của mỗi đơn hàng vẫn được giữ "
+"nguyên, còn địa chỉ sau khi chuyển đổi sẽ được lưu riêng."
 
 #: includes/class-vn-address-admin.php:334
 msgid "Address Data"
@@ -336,34 +351,43 @@ msgid "%1$d provinces, %2$d wards loaded (new structure)."
 msgstr "Đã tải %1$d tỉnh thành, %2$d xã/phường (cấu trúc mới)."
 
 #. translators: %s: configured server URL
-#: includes/class-vn-address-admin.php:393
+#: includes/class-vn-address-admin.php:394
 #, php-format
 msgid ""
 "API Server: %s (falls back to bundled data automatically if unreachable)."
-msgstr "API Server: %s (tự động quay lại dùng dữ liệu tích hợp sẵn nếu không kết nối được)."
+msgstr ""
+"API Server: %s (tự động quay lại dùng dữ liệu tích hợp sẵn nếu không kết nối "
+"được)."
 
-#: includes/class-vn-address-admin.php:405
-#: includes/class-vn-address-admin.php:443
-#: includes/class-vn-address-admin.php:461
-#: includes/class-vn-address-admin.php:480
+#: includes/class-vn-address-admin.php:407
+#: includes/class-vn-address-admin.php:445
+#: includes/class-vn-address-admin.php:463
+#: includes/class-vn-address-admin.php:482
 msgid "Permission denied"
 msgstr "Từ chối quyền truy cập"
 
+#: includes/class-vn-address-admin.php:413
+msgid ""
+"Enter a server address first. With the field blank, the plugin uses only its "
+"bundled data."
+msgstr ""
+"Hãy nhập địa chỉ máy chủ trước. Khi để trống, plugin chỉ dùng dữ liệu có sẵn."
+
 #. translators: %d: HTTP status code
-#: includes/class-vn-address-admin.php:423
+#: includes/class-vn-address-admin.php:425
 #, php-format
 msgid "Server responded with HTTP %d"
 msgstr "Server phản hồi với mã HTTP %d"
 
-#: includes/class-vn-address-admin.php:430
+#: includes/class-vn-address-admin.php:432
 msgid "Server responded, but not in the expected format"
 msgstr "Server có phản hồi nhưng không đúng định dạng mong đợi"
 
-#: includes/class-vn-address-admin.php:434
+#: includes/class-vn-address-admin.php:436
 msgid "Connection successful!"
 msgstr "Kết nối thành công!"
 
-#: includes/class-vn-address-admin.php:449
+#: includes/class-vn-address-admin.php:451
 msgid "Cache cleared successfully!"
 msgstr "Đã xóa bộ nhớ đệm thành công!"
 
@@ -536,14 +560,14 @@ msgstr ""
 "Vietnam Address for WooCommerce yêu cầu WooCommerce được cài đặt và kích "
 "hoạt."
 
-#: vn-address-woocommerce.php:115
+#: vn-address-woocommerce.php:145
 msgid "Settings"
 msgstr "Cài đặt"
 
-#: vn-address-woocommerce.php:192
+#: vn-address-woocommerce.php:222
 msgid "Province code is required"
 msgstr "Cần có mã tỉnh/thành phố"
 
-#: vn-address-woocommerce.php:207
+#: vn-address-woocommerce.php:237
 msgid "Parent code is required"
 msgstr "Cần có mã cấp trên"

@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: OneStudio Vietnam Address for WooCommerce
- * Plugin URI: https://onestudio.vn/plugins/vietnam-address-woocommerce
+ * Plugin URI: https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/
  * Description: Integrates the latest Vietnamese administrative addresses into WooCommerce. Supports converting old addresses to new addresses.
  * Version: 1.1.7
  * Author: OneStudio
- * Author URI: https://onestudio.vn
+ * Author URI: https://github.com/onestudiovn
  * Text Domain: onestudio-vietnam-address-for-woocommerce
  * Domain Path: /languages
  * Requires at least: 5.8
@@ -89,6 +89,7 @@ class VN_Address_WooCommerce {
         // translation functions called before 'init' now trigger a
         // _doing_it_wrong() notice. Priority 5 so it runs before this
         // class's own init() below, in case anything there needs strings.
+        add_action('init', array($this, 'maybe_upgrade'), 1);
         add_action('init', array($this, 'load_textdomain'), 5);
         add_action('init', array($this, 'init'));
         add_filter('plugin_action_links_' . VN_ADDRESS_WC_PLUGIN_BASENAME, array($this, 'plugin_action_links'));
@@ -106,6 +107,35 @@ class VN_Address_WooCommerce {
 
         // Converter
         VN_Address_Converter::get_instance();
+    }
+
+    /**
+     * One-time changes for a site updating from an older version, run once
+     * per version. Plugin updates don't fire the activation hook, so this is
+     * how they reach existing installs.
+     *
+     * 1.1.7: older versions saved a data server address on activation
+     * (api.onestudio.vn, before that api.jungdev.com). The onestudio.vn domain
+     * no longer exists and the plugin now ships with no default server, so
+     * that saved default is cleared and the site uses the bundled data, like a
+     * fresh install. Any other address is the administrator's own and stays.
+     */
+    public function maybe_upgrade() {
+        $installed = (string) get_option('vn_address_wc_version', '');
+        if (VN_ADDRESS_WC_VERSION === $installed) {
+            return;
+        }
+
+        if ('' === $installed || version_compare($installed, '1.1.7', '<')) {
+            $saved = untrailingslashit(trim((string) get_option('vn_address_wc_server_url', '')));
+            if (in_array($saved, VN_Address_Data::LEGACY_DEFAULT_SERVER_URLS, true)) {
+                update_option('vn_address_wc_server_url', '');
+                VN_Address_Data::get_instance()->clear_server_cache();
+                wp_clear_scheduled_hook('vn_address_wc_warm_cache');
+            }
+        }
+
+        update_option('vn_address_wc_version', VN_ADDRESS_WC_VERSION);
     }
 
     /**
@@ -226,9 +256,6 @@ function vn_address_wc_activate() {
     // Create default options
     if (!get_option('vn_address_wc_structure')) {
         add_option('vn_address_wc_structure', 'new');
-    }
-    if (!get_option('vn_address_wc_server_url')) {
-        add_option('vn_address_wc_server_url', 'https://api.onestudio.vn');
     }
 }
 

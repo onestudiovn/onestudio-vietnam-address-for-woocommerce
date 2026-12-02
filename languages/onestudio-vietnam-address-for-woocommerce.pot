@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: OneStudio Vietnam Address for WooCommerce 1.1.6\n"
+"Project-Id-Version: OneStudio Vietnam Address for WooCommerce 1.1.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/onestudio-vietnam-address-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-24T03:43:39+00:00\n"
+"POT-Creation-Date: 2026-12-02T04:21:32+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: onestudio-vietnam-address-for-woocommerce\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: vn-address-woocommerce.php
-msgid "https://onestudio.vn/plugins/vietnam-address-woocommerce"
+msgid "https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/"
 msgstr ""
 
 #. Description of the plugin
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: vn-address-woocommerce.php
-msgid "https://onestudio.vn"
+msgid "https://github.com/onestudiovn"
 msgstr ""
 
 #: includes/class-vn-address-admin.php:81
@@ -186,7 +186,7 @@ msgid "API Server"
 msgstr ""
 
 #: includes/class-vn-address-admin.php:281
-msgid "Keep the default address filled in here to get administrative address changes (province/ward renames, boundary updates) as soon as they're published, without needing to update the plugin itself. Checkout still works even if this is left blank or the server is temporarily unreachable - the plugin automatically falls back to the data bundled with the plugin."
+msgid "Leave this blank to use only the address data bundled with the plugin, which is updated with each plugin release. To get administrative changes (province/ward renames, boundary updates) without waiting for a plugin update, enter the address of a data server you run. If that server is unreachable, checkout falls back to the bundled data automatically."
 msgstr ""
 
 #. translators: %s: link to the VietMap open data source
@@ -198,7 +198,7 @@ msgstr ""
 #. translators: %s: link to the self-hostable API server source code on GitHub
 #: includes/class-vn-address-admin.php:296
 #, php-format
-msgid "Prefer to run your own copy instead of relying on ours? The server is open source: %s."
+msgid "The data server is open source, so you can run your own copy: %s."
 msgstr ""
 
 #: includes/class-vn-address-admin.php:306
@@ -270,33 +270,37 @@ msgid "%1$d provinces, %2$d wards loaded (new structure)."
 msgstr ""
 
 #. translators: %s: configured server URL
-#: includes/class-vn-address-admin.php:393
+#: includes/class-vn-address-admin.php:394
 #, php-format
 msgid "API Server: %s (falls back to bundled data automatically if unreachable)."
 msgstr ""
 
-#: includes/class-vn-address-admin.php:405
-#: includes/class-vn-address-admin.php:443
-#: includes/class-vn-address-admin.php:461
-#: includes/class-vn-address-admin.php:480
+#: includes/class-vn-address-admin.php:407
+#: includes/class-vn-address-admin.php:445
+#: includes/class-vn-address-admin.php:463
+#: includes/class-vn-address-admin.php:482
 msgid "Permission denied"
 msgstr ""
 
+#: includes/class-vn-address-admin.php:413
+msgid "Enter a server address first. With the field blank, the plugin uses only its bundled data."
+msgstr ""
+
 #. translators: %d: HTTP status code
-#: includes/class-vn-address-admin.php:423
+#: includes/class-vn-address-admin.php:425
 #, php-format
 msgid "Server responded with HTTP %d"
 msgstr ""
 
-#: includes/class-vn-address-admin.php:430
+#: includes/class-vn-address-admin.php:432
 msgid "Server responded, but not in the expected format"
 msgstr ""
 
-#: includes/class-vn-address-admin.php:434
+#: includes/class-vn-address-admin.php:436
 msgid "Connection successful!"
 msgstr ""
 
-#: includes/class-vn-address-admin.php:449
+#: includes/class-vn-address-admin.php:451
 msgid "Cache cleared successfully!"
 msgstr ""
 
@@ -457,14 +461,14 @@ msgstr ""
 msgid "Vietnam Address for WooCommerce requires WooCommerce to be installed and activated."
 msgstr ""
 
-#: vn-address-woocommerce.php:115
+#: vn-address-woocommerce.php:145
 msgid "Settings"
 msgstr ""
 
-#: vn-address-woocommerce.php:192
+#: vn-address-woocommerce.php:222
 msgid "Province code is required"
 msgstr ""
 
-#: vn-address-woocommerce.php:207
+#: vn-address-woocommerce.php:237
 msgid "Parent code is required"
 msgstr ""

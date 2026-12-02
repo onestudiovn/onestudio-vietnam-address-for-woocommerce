@@ -233,7 +233,7 @@ class VN_Address_Admin {
                                             printf(
                                                 /* translators: %s: "Learn more" link to the plugin homepage */
                                                 esc_html__('Choose the default address structure for the checkout form. Customers can change it when placing an order. %s', 'onestudio-vietnam-address-for-woocommerce'),
-                                                '<a href="https://onestudio.vn/plugins/vietnam-address-woocommerce" target="_blank" rel="noopener noreferrer">' . esc_html__('Learn more', 'onestudio-vietnam-address-for-woocommerce') . '</a>'
+                                                '<a href="https://wordpress.org/plugins/onestudio-vietnam-address-for-woocommerce/" target="_blank" rel="noopener noreferrer">' . esc_html__('Learn more', 'onestudio-vietnam-address-for-woocommerce') . '</a>'
                                             );
                                             ?>
                                         </p>
@@ -278,7 +278,7 @@ class VN_Address_Admin {
                                         </button>
                                         <span id="server-status"></span>
                                         <p class="description">
-                                            <?php esc_html_e('Keep the default address filled in here to get administrative address changes (province/ward renames, boundary updates) as soon as they\'re published, without needing to update the plugin itself. Checkout still works even if this is left blank or the server is temporarily unreachable - the plugin automatically falls back to the data bundled with the plugin.', 'onestudio-vietnam-address-for-woocommerce'); ?>
+                                            <?php esc_html_e('Leave this blank to use only the address data bundled with the plugin, which is updated with each plugin release. To get administrative changes (province/ward renames, boundary updates) without waiting for a plugin update, enter the address of a data server you run. If that server is unreachable, checkout falls back to the bundled data automatically.', 'onestudio-vietnam-address-for-woocommerce'); ?>
                                         </p>
                                         <p class="description">
                                             <?php
@@ -293,7 +293,7 @@ class VN_Address_Admin {
                                             <?php
                                             printf(
                                                 /* translators: %s: link to the self-hostable API server source code on GitHub */
-                                                esc_html__('Prefer to run your own copy instead of relying on ours? The server is open source: %s.', 'onestudio-vietnam-address-for-woocommerce'),
+                                                esc_html__('The data server is open source, so you can run your own copy: %s.', 'onestudio-vietnam-address-for-woocommerce'),
                                                 '<a href="https://github.com/onestudiovn/onestudio-vietnam-address-api-server" target="_blank" rel="noopener noreferrer">github.com/onestudiovn/onestudio-vietnam-address-api-server</a>'
                                             );
                                             ?>
@@ -347,7 +347,7 @@ class VN_Address_Admin {
                     <div class="vn-address-widget">
                         <h3><?php esc_html_e('Support', 'onestudio-vietnam-address-for-woocommerce'); ?></h3>
                         <p><?php esc_html_e('Need help? Contact us.', 'onestudio-vietnam-address-for-woocommerce'); ?></p>
-                        <a href="mailto:info@onestudio.vn" class="button button-secondary">
+                        <a href="https://wordpress.org/support/plugin/onestudio-vietnam-address-for-woocommerce/" class="button button-secondary" target="_blank" rel="noopener noreferrer">
                             <?php esc_html_e('Contact Support', 'onestudio-vietnam-address-for-woocommerce'); ?>
                         </a>
                     </div>
@@ -358,7 +358,7 @@ class VN_Address_Admin {
                             <strong><?php esc_html_e('Version:', 'onestudio-vietnam-address-for-woocommerce'); ?></strong> <?php echo esc_html(VN_ADDRESS_WC_VERSION); ?><br>
                             <strong><?php esc_html_e('Structure:', 'onestudio-vietnam-address-for-woocommerce'); ?></strong> <?php echo get_option('vn_address_wc_structure') === 'new' ? esc_html__('New (34 provinces)', 'onestudio-vietnam-address-for-woocommerce') : esc_html__('Old (63 provinces)', 'onestudio-vietnam-address-for-woocommerce'); ?><br>
                             <strong><?php esc_html_e('Author:', 'onestudio-vietnam-address-for-woocommerce'); ?></strong> OneStudio<br>
-                            <strong><?php esc_html_e('Website:', 'onestudio-vietnam-address-for-woocommerce'); ?></strong> <a href="https://onestudio.vn" target="_blank" rel="noopener noreferrer">onestudio.vn</a>
+                            <strong><?php esc_html_e('Website:', 'onestudio-vietnam-address-for-woocommerce'); ?></strong> <a href="https://github.com/onestudiovn" target="_blank" rel="noopener noreferrer">github.com/onestudiovn</a>
                         </p>
                     </div>
                 </div>
@@ -410,7 +410,7 @@ class VN_Address_Admin {
         $url = isset($_POST['url']) ? esc_url_raw(wp_unslash($_POST['url'])) : '';
 
         if (empty($url)) {
-            $url = VN_Address_Data::DEFAULT_SERVER_URL;
+            wp_send_json_error(array('message' => __('Enter a server address first. With the field blank, the plugin uses only its bundled data.', 'onestudio-vietnam-address-for-woocommerce')));
         }
 
         $response = wp_remote_get(rtrim($url, '/') . '/api/v1/provinces?structure=new', array('timeout' => 8));
